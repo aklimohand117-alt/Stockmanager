@@ -1,3 +1,5 @@
+const produits = chargerProduits();
+
 const nombreProduits = produits.length;
 let stockTotal = 0;
 for (const produit of produits) {
