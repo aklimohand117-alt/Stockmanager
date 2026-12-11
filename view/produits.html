@@ -21,11 +21,11 @@
         <p class="menu-title">ESPACE DE GESTION</p>
 
         <nav>
-            <a href="index.php">▦ Tableau de bord</a>
+            <a href="dashboard.html">▦ Tableau de bord</a>
             <a href="produits.html" class="active">◇ Produits</a>
-            <a href="#">↓ Entrées de stock</a>
-            <a href="#">↑ Sorties de stock</a>
-            <a href="#">♙ Utilisateurs</a>
+            <a href="entrees.html">↓ Entrées de stock</a>
+            <a href="sorties.html">↑ Sorties de stock</a>
+            <a href="utilisateurs.html">♙ Utilisateurs</a>
         </nav>
 
         <div class="sidebar-footer">
@@ -61,14 +61,17 @@
                     + Ajouter un produit
                 </button>
             </div>
-
-            <!-- STATISTIQUES -->
             <div class="tabs">
-                <span class="selected">Tous les produits <b>1 248</b></span>
-                <span>Stock faible <b>18</b></span>
+
+             <a href="produits.html">Tous les produits</a>
+
+             <a href="alertedestock.html">Stock faible</a>
             </div>
 
-            <!-- RECHERCHE -->
+            
+            
+
+           
             <div class="filters">
                 <input type="text" placeholder="⌕  Rechercher par référence ou nom du produit...">
 
@@ -221,6 +224,6 @@
     </main>
 
 </div>
-
+<script src="../controle/produits.js"></script>
 </body>
 </html>

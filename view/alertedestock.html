@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alertes de stock - StockManager</title>
+    <link rel="stylesheet" href="../css/alertes.css">
+</head>
+
+<body>
+
+   
+    <aside class="sidebar">
+
+        <div class="logo">
+            📦 StockManager
+        </div>
+
+        <nav>
+            <a href="dashboard.html">🏠 Tableau de bord</a>
+            <a href="produits.html">📦 Produits</a>
+            <a href="entrees.html">⇄ Mouvements de stock</a>
+            <a href="alertes.html" class="active">🔔 Alertes de stock</a>
+            <a href="utilisateurs.html">👥 Utilisateurs</a>
+        </nav>
+
+        <div class="logout">
+            <a href="connexion.html">⇥ Déconnexion</a>
+        </div>
+
+    </aside>
+
+
+   
+    <main class="main-content">
+
+        
+        <header class="topbar">
+
+            <button class="menu-button">☰</button>
+
+            <div class="user-info">
+                <span>🔔</span>
+                <span>👤 Admin</span>
+                <span>⌄</span>
+            </div>
+
+        </header>
+
+
+        <section class="page-header">
+
+            <h1>🔔 Alertes de stock</h1>
+
+            <p>
+                Consultez les produits en rupture ou en stock faible.
+            </p>
+
+        </section>
+
+
+        
+        <section class="statistics">
+
+            <div class="stat-card rupture">
+
+                <span class="stat-icon">📦</span>
+
+                <div>
+                    <h2>2</h2>
+                    <p>Produits en rupture</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card faible">
+
+                <span class="stat-icon">⚠️</span>
+
+                <div>
+                    <h2>3</h2>
+                    <p>Produits en stock faible</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+        <section class="filters">
+
+            <input
+                type="text"
+                placeholder="🔍 Rechercher un produit..."
+            >
+
+            <select>
+                <option value="tous">Statut : Tous</option>
+                <option value="rupture">Rupture</option>
+                <option value="faible">Stock faible</option>
+            </select>
+
+            <button class="refresh-button">
+                ⟳ Actualiser
+            </button>
+
+        </section>
+
+
+        
+        <section class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Produit</th>
+                        <th>Référence</th>
+                        <th>Stock actuel</th>
+                        <th>Stock minimum</th>
+                        <th>Statut</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>🖨️ Cartouche d'encre</td>
+                        <td>CAR-001</td>
+                        <td class="zero">0</td>
+                        <td>5</td>
+                        <td><span class="badge rupture-badge">Rupture</span></td>
+                        <td><button class="order-button">🛒 Réapprovisionner</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>🖱️ Souris sans fil</td>
+                        <td>SOU-002</td>
+                        <td>3</td>
+                        <td>10</td>
+                        <td><span class="badge faible-badge">Stock faible</span></td>
+                        <td><button class="order-button">🛒 Réapprovisionner</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>⌨️ Clavier</td>
+                        <td>CLA-003</td>
+                        <td>4</td>
+                        <td>10</td>
+                        <td><span class="badge faible-badge">Stock faible</span></td>
+                        <td><button class="order-button">🛒 Réapprovisionner</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>🔌 Câble HDMI</td>
+                        <td>CAB-004</td>
+                        <td class="zero">0</td>
+                        <td>5</td>
+                        <td><span class="badge rupture-badge">Rupture</span></td>
+                        <td><button class="order-button">🛒 Réapprovisionner</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>🖥️ Écran 24"</td>
+                        <td>ECR-005</td>
+                        <td>6</td>
+                        <td>10</td>
+                        <td><span class="badge faible-badge">Stock faible</span></td>
+                        <td><button class="order-button">🛒 Réapprovisionner</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
