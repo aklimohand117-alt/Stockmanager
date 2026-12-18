@@ -20,3 +20,19 @@ function chargerProduits() {
 function sauvegarderProduits(liste) {
   localStorage.setItem("sm_produits", JSON.stringify(liste));
 }
+
+// ---------- Mouvements (entrées / sorties) ----------
+
+function chargerMouvements() {
+  const texte = localStorage.getItem("sm_mouvements");
+  if (texte === null) {
+    return [];   // casier vide : aucun mouvement pour l'instant
+  }
+  return JSON.parse(texte);
+}
+
+function ajouterMouvement(mouvement) {
+  const mouvements = chargerMouvements();
+  mouvements.unshift(mouvement);   // ajoute au DÉBUT : le plus récent en premier
+  localStorage.setItem("sm_mouvements", JSON.stringify(mouvements));
+}
