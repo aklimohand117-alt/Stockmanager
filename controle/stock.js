@@ -36,3 +36,27 @@ function ajouterMouvement(mouvement) {
   mouvements.unshift(mouvement);   // ajoute au DÉBUT : le plus récent en premier
   localStorage.setItem("sm_mouvements", JSON.stringify(mouvements));
 }
+
+// ---------- Outils partagés ----------
+
+// Renvoie le produit qui porte cet id (ou undefined s'il n'existe pas)
+function trouverProduit(produits, id) {
+  return produits.find(function (produit) {
+    return produit.id === id;
+  });
+}
+
+// Crée une référence du type PRD-0007 à partir d'un id
+function creerReference(id) {
+  return "PRD-" + String(id).padStart(4, "0");
+}
+
+// Remplit une liste déroulante <select> avec tous les produits
+function remplirSelectProduits(select, produits) {
+  for (const produit of produits) {
+    const option = document.createElement("option");
+    option.value = produit.id;
+    option.textContent = produit.nom + " (stock : " + produit.quantite + ")";
+    select.appendChild(option);
+  }
+}

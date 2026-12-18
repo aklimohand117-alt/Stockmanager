@@ -67,3 +67,55 @@ button {
 button:hover {
     background-color: #354d68;
 }
+
+select {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+/* ===== Barre de navigation (ajoutée) ===== */
+.barre-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background-color: #26364a;
+    padding: 16px 40px;
+}
+
+.barre-nav strong {
+    color: white;
+    margin-right: 20px;
+}
+
+.barre-nav a {
+    color: #cfd8e3;
+    text-decoration: none;
+}
+
+.barre-nav a:hover,
+.barre-nav a.active {
+    color: white;
+    font-weight: bold;
+}
+
+/* ===== Messages de validation (ajoutés) ===== */
+.message {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.message.success {
+    color: #1e8a4c;
+}
+
+.message.error {
+    color: #c0392b;
+}
+
+#champs-nouveau {
+    display: flex;
+    flex-direction: column;
+}

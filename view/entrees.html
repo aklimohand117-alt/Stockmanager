@@ -1,44 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entrées des produits</title>
+    <title>StockManager - Entrées de stock</title>
     <link rel="stylesheet" href="css/entrees.css">
 </head>
 <body>
 
+    <nav class="barre-nav">
+        <strong>StockManager</strong>
+        <a href="dashboard.html">Tableau de bord</a>
+        <a href="produits.html">Produits</a>
+        <a href="entrees.html" class="active">Entrées</a>
+        <a href="sorties.html">Sorties</a>
+        <a href="alertedestock.html">Alertes</a>
+    </nav>
+
     <div class="container">
         <h1>Entrées des produits</h1>
-        <p>Enregistrer les nouveaux produits reçus dans le stock.</p>
+        <p>Enregistrer les produits reçus dans le stock.</p>
 
         <div class="formulaire">
             <h2>Nouvelle entrée</h2>
 
-            <form>
-                <label>Nom du produit</label>
-                <input type="text" placeholder="Ex : Ordinateur">
+            <form id="form-entree">
+                <label for="produit">Produit</label>
+                <select id="produit">
+                    <option value="nouveau">+ Nouveau produit</option>
+                </select>
 
-                <label>Catégorie</label>
-                <input type="text" placeholder="Ex : Informatique">
+                <!-- Ces champs ne servent que pour un nouveau produit -->
+                <div id="champs-nouveau">
+                    <label for="nom">Nom du produit</label>
+                    <input type="text" id="nom" placeholder="Ex : Surligneur jaune">
 
-                <label>Quantité reçue</label>
-                <input type="number" placeholder="Entrez la quantité">
+                    <label for="categorie">Catégorie</label>
+                    <select id="categorie">
+                        <option>Papeterie</option>
+                        <option>Consommables</option>
+                        <option>Classement</option>
+                        <option>Écriture</option>
+                        <option>Fournitures</option>
+                    </select>
 
-                <label>Fournisseur</label>
-                <input type="text" placeholder="Nom du fournisseur">
+                    <label for="prix">Prix unitaire (€)</label>
+                    <input type="number" id="prix" step="0.01" min="0" placeholder="Ex : 2.50">
 
-                <label>Prix unitaire (€)</label>
-                <input type="number" step="0.01" placeholder="Ex : 250">
+                    <label for="seuil">Seuil d'alerte</label>
+                    <input type="number" id="seuil" min="0" placeholder="Ex : 20">
+                </div>
 
-                <label>Date d'entrée</label>
-                <input type="date">
+                <label for="quantite">Quantité reçue</label>
+                <input type="number" id="quantite" min="1" placeholder="Entrez la quantité">
+
+                <label for="fournisseur">Fournisseur</label>
+                <input type="text" id="fournisseur" placeholder="Nom du fournisseur">
+
+                <label for="date">Date d'entrée</label>
+                <input type="date" id="date">
+
+                <p id="message" class="message"></p>
 
                 <button type="submit">Enregistrer l'entrée</button>
             </form>
         </div>
     </div>
 
+    <script src="../controle/stock.js"></script>
+    <script src="../controle/entrees.js"></script>
 </body>
 </html>
